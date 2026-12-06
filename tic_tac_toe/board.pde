@@ -44,13 +44,13 @@ void makeComputerMove(char[] board, GameState state) {
     board[move] = 'X';
 
     if (checkWin(board, 'X')) {
-      println("Computer wins!");
+      println("The computer won!");
       state.gameOver = true;
       return;
     }
 
     if (isBoardFull(board)) {
-      println("No one has won.");
+      println("Neither you nor the computer has won.");
       state.gameOver = true;
       return;
     }
