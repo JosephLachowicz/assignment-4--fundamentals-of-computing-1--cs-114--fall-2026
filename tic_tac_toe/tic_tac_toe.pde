@@ -21,7 +21,14 @@ void draw() {
 
 void keyPressed() {
   if (state.gameOver) {
-    println();
+
+    if (checkWin(board, 'X')) {
+      println("The computer won!");
+    } else if (checkWin(board, 'O')) {
+      println("User wins!");
+    } else {
+      println("No one has won.");
+    }
     return;
   }
 
