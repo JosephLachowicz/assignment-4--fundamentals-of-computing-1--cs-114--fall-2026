@@ -48,6 +48,6 @@ void keyPressed() {
       println("Square already taken.");
     }
   } else {
-    println("You pressed an incorrect key.");
+    println("You did not press a number between 0-8.");
   }
 }
