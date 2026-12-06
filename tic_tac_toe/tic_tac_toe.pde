@@ -21,7 +21,6 @@ void draw() {
 
 void keyPressed() {
   if (state.gameOver) {
-    println("The game has ended.");
     return;
   }
 
