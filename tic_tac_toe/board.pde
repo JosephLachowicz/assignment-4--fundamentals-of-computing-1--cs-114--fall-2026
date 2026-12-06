@@ -1,10 +1,10 @@
-void initializeBoard(char[][] board) {
+void initializeBoard(char[] board) {
   for (int i = 0; i < 9; i++) {
-      board[i][j] = '\0';
+    board[i] = '\0';
   }
 }
 
-boolean checkWin(char[][] board, char player) {
+boolean checkWin(char[] board, char player) {
   int[][] winCombos = {
     {0, 1, 2}, {3, 4, 5}, {6, 7, 8},
     {0, 3, 6}, {1, 4, 7}, {2, 5, 8},
@@ -18,7 +18,7 @@ boolean checkWin(char[][] board, char player) {
   return false;
 }
 
-boolean isBoardFull(char[][] board) {
+boolean isBoardFull(char[] board) {
   for (int i = 0; i < 9; i++) {
     if (board[i] == '\0') {
       return false;
@@ -42,9 +42,10 @@ void makeComputerMove(char[] board, GameState state) {
 
   if (move != -1) {
     board[move] = 'X';
+
     if (checkWin(board, 'X')) {
+      println("Computer wins!");
       state.gameOver = true;
-      state.winner = 'X';
       return;
     }
 

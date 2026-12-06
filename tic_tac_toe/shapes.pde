@@ -24,16 +24,16 @@ void drawCircle(float x, float y) {
   ellipse(x, y, 90, 90);
 }
 
-void drawBoard(char[][] board) {
+void drawBoard(char[] board) {
   for (int i = 0; i < 9; i++) {
     int row = i / 3;
     int col = i % 3;
     float x = col * cellSize + (cellSize / 2);
     float y = row * cellSize + (cellSize / 2);
 
-    if (board[row][col] == 'X') {
+    if (board[i] == 'X') {
       drawX(x, y);
-    } else if (board[row][col] == 'O') {
+    } else if (board[i] == 'O') {
       drawCircle(x, y);
     }
   }
