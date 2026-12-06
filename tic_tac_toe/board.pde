@@ -32,15 +32,16 @@ void makeComputerMove(char[] board, GameState state) {
     return;
   }
 
-  int move = -1;
+  ArrayList<Integer> availableMoves = new ArrayList<Integer>();
   for (int i = 0; i < 9; i++) {
     if (board[i] == '\0') {
-      move = i;
-      break;
+      availableMoves.add(i);
     }
   }
 
-  if (move != -1) {
+  if (availableMoves.size() > 0) {
+    int randomIndex = (int) random(availableMoves.size());
+    int move = availableMoves.get(randomIndex);
     board[move] = 'X';
 
     if (checkWin(board, 'X')) {
