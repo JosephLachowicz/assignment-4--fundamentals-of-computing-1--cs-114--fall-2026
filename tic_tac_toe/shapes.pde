@@ -14,7 +14,7 @@ void drawX(float x, float y) {
   strokeWeight(6);
   float offset = 40;
   line(x - offset, y - offset, x + offset, y + offset);
-  line(x + cellSize, y - offset, x - offset, y + offset);
+  line(x + offset, y - offset, x - offset, y + offset);
 }
 
 void drawCircle(float x, float y) {
